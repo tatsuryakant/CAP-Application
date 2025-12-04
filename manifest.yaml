@@ -1,0 +1,8 @@
+applications:
+  - name: products-app
+    memory: 512M
+    instances: 1
+    buildpacks:
+      - nodejs_buildpack
+    path: .
+    command: npm start
